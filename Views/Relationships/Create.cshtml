@@ -1,0 +1,54 @@
+﻿@model Chicken_Hatchery.Models.Relationship
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>Relationship</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="FeedQuantity" class="control-label"></label>
+                <input asp-for="FeedQuantity" class="form-control" />
+                <span asp-validation-for="FeedQuantity" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Vaccination" class="control-label"></label>
+                <input asp-for="Vaccination" class="form-control" />
+                <span asp-validation-for="Vaccination" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DayCount" class="control-label"></label>
+                <input asp-for="DayCount" class="form-control" />
+                <span asp-validation-for="DayCount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DayLoss" class="control-label"></label>
+                <input asp-for="DayLoss" class="form-control" />
+                <span asp-validation-for="DayLoss" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="HNumber" class="control-label"></label>
+                <select asp-for="HNumber" class ="form-control" asp-items="ViewBag.HNumber"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="CcNumber" class="control-label"></label>
+                <select asp-for="CcNumber" class ="form-control" asp-items="ViewBag.CcNumber"></select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

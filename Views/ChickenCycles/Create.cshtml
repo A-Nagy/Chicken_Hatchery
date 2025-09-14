@@ -1,0 +1,66 @@
+﻿@model Chicken_Hatchery.Models.ChickenCycle
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>ChickenCycle</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Number" class="control-label"></label>
+                <input asp-for="Number" class="form-control" />
+                <span asp-validation-for="Number" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ReceivedDate" class="control-label"></label>
+                <input asp-for="ReceivedDate" class="form-control" />
+                <span asp-validation-for="ReceivedDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DudeDate" class="control-label"></label>
+                <input asp-for="DudeDate" class="form-control" />
+                <span asp-validation-for="DudeDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CycleDuration" class="control-label"></label>
+                <input asp-for="CycleDuration" class="form-control" />
+                <span asp-validation-for="CycleDuration" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Type" class="control-label"></label>
+                <input asp-for="Type" class="form-control" />
+                <span asp-validation-for="Type" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Quantity" class="control-label"></label>
+                <input asp-for="Quantity" class="form-control" />
+                <span asp-validation-for="Quantity" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ReceivedWeight" class="control-label"></label>
+                <input asp-for="ReceivedWeight" class="form-control" />
+                <span asp-validation-for="ReceivedWeight" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DudeWeight" class="control-label"></label>
+                <input asp-for="DudeWeight" class="form-control" />
+                <span asp-validation-for="DudeWeight" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

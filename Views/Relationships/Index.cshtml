@@ -1,0 +1,66 @@
+﻿@model IEnumerable<Chicken_Hatchery.Models.Relationship>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+    <h1>Following The Cycles Details</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FeedQuantity)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Vaccination)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DayCount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DayLoss)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CcNumberNavigation)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.HNumberNavigation)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FeedQuantity)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Vaccination)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DayCount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DayLoss)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CcNumberNavigation.Number)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.HNumberNavigation.Number)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

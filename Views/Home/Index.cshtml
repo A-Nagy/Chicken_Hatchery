@@ -1,0 +1,22 @@
+﻿@model IEnumerable<Chicken_Hatchery.Models.ChickenCycle>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Home</h1>
+
+
+<div class="row">
+
+    @foreach (var Item in Model)
+    {
+
+    <div class="col-md-4">
+        <h2>@Item.Type</h2>
+        <p>@Item.Quantity</p>
+        <p>@Item.DudeDate</p>
+       
+
+    </div>
+    }
+</div>

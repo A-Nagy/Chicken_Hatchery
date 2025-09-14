@@ -1,0 +1,54 @@
+﻿@model IEnumerable<Chicken_Hatchery.Models.Hatchery>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+    <h1>The Hatchery</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ProcessingType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Capacity)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Location)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.LastCheck)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProcessingType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Capacity)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Location)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.LastCheck)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Number">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Number">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Number">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
